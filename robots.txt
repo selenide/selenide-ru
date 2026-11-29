@@ -1,3 +1,2 @@
 User-agent: *
-Host: selenide.org
-Sitemap: https://selenide.org/sitemap
+Sitemap: https://ru.selenide.org/sitemap.xml

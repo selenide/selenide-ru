@@ -1,4 +1,5 @@
 com.codeborne.selenide
+com.codeborne.selenide.ai
 com.codeborne.selenide.appium
 com.codeborne.selenide.appium.commands
 com.codeborne.selenide.appium.conditions
